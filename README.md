@@ -1,16 +1,44 @@
-## Hi there 👋
+# Salut, moi c'est Edem ! 👋
 
-<!--
-**Edem808/Edem808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎨 Designer UX/UI & 💻 Développeur Front-End
+Étudiant en **BUT MMI** (Métiers du Multimédia et de l'Internet) avec une spécialisation en **Stratégie UX**. Je transforme des concepts complexes en interfaces intuitives et mémorables.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Recherche Actuelle
+- 📅 **Stage :** Disponible à partir d'**Avril 2026**
+- 🎓 **Alternance :** Disponible pour **Septembre 2026** (Région Parisienne)
+
+---
+
+### 🛠️ Compétences & Outils
+**Design & Stratégie**
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
+![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+- *UX Research, Prototypage, Wireframing, Stratégie de communication*
+
+**Développement Front-End**
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+
+---
+
+### 📂 Projets Récents
+- **Morphème :** [Détails sur mon portfolio](https://www.edemh.com/)
+- **ARMOR IMMO :** Site pour agence immobilière.
+- **Mesopotadiv :** Projet créatif numérique.
+- **6564656d Archive :** Projet de veille et design.
+
+---
+
+### 📬 Me contacter
+- 🌐 **Portfolio :** [edemh.com](https://www.edemh.com/)
+- 💼 **LinkedIn :** [linkedin.com/in/edemhm](https://www.linkedin.com/in/edemhm/)
+- 📧 **Email :** [contact@edemh.com](mailto:contact@edemh.com)
+
+---
+
+### 📊 Statistiques GitHub
+![Stats de Edem](https://github-readme-stats.vercel.app/api?username=Edem808&show_icons=true&theme=radical)
+![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=Edem808&layout=compact&theme=radical)
