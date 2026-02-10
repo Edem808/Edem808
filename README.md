@@ -26,9 +26,9 @@
 
 ### 📂 Projets Récents
 - **Morphème :** [Détails sur mon portfolio](https://www.edemh.com/)
-- **ARMOR IMMO :** Site pour agence immobilière.
-- **Mesopotadiv :** Projet créatif numérique.
-- **6564656d Archive :** Projet de veille et design.
+- **ARMOR IMMO :** Maquette de site pour agence immobilière basé en Bretagne.
+- **Mesopotadiv :** Projet PHP MVC pour apprendre les divisions mesopotamienne a des enfants.
+- **6564656d Archive :** Projet de personnel mode (https://6564656d-archive.vercel.app/).
 
 ---
 
@@ -40,5 +40,8 @@
 ---
 
 ### 📊 Statistiques GitHub
-![Stats de Edem](https://github-readme-stats.vercel.app/api?username=Edem808&show_icons=true&theme=radical)
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=Edem808&layout=compact&theme=radical)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Edem808&show_icons=true&theme=radical" alt="Stats de Edem" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edem808&layout=compact&theme=radical" alt="Langages les plus utilisés" />
+</p>
